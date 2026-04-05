@@ -621,21 +621,6 @@
 
     <h2>4.1 Confirmación técnica de falsedad</h2>
 
-    <div class="stat-row">
-      <div class="stat-card">
-        <span class="stat-value">100%</span>
-        <span class="stat-label">Hive Moderation · probabilidad sintética</span>
-      </div>
-      <div class="stat-card">
-        <span class="stat-value">95%</span>
-        <span class="stat-label">Sight Engine · probabilidad sintética</span>
-      </div>
-      <div class="stat-card">
-        <span class="stat-value">97,5%</span>
-        <span class="stat-label">Promedio consolidado · dos motores</span>
-      </div>
-    </div>
-
     <div class="body-text">
       <p>Hive Moderation arrojó un 100% de probabilidad de origen sintético y Sight Engine un 95%, con un promedio consolidado de 97,5%, cifra que supera el umbral del 90% considerado estándar en la industria para determinar contenido no fotográfico. La confluencia de dos motores independientes en valores extremos elimina la posibilidad de un falso positivo aislado.</p>
       <p>Según Meirelles (2014), el cerebro reconoce estructuras visuales coherentes a partir de relaciones espaciales; precisamente en esa coherencia aparente reside la eficacia del engaño, ya que la imagen activa patrones de reconocimiento antes de que el ojo crítico detecte anomalías como el texto deformado ("Carabenersej de Chile") o las proporciones incorrectas de la maquinaria. La búsqueda inversa localizó la imagen en el portal peruano "Agenda País", donde fue publicada con aclaración explícita de origen artificial, confirmando que fue descontextualizada antes de viralizarse en Chile.</p>
