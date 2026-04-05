@@ -114,7 +114,7 @@
       max-width: 660px;
     }
 
-    /* ── AUTHORS ─────────────────────────────────────────────── */
+    /* ── Balma Ayala  Caroline Herrera  Fabián Valenzuela  Vicente Tapia ─────────────────────────────────────────────── */
     .authors-block { margin-bottom: 2rem; }
 
     .authors-label {
