@@ -126,8 +126,8 @@
       margin-bottom: 0.6rem;
     }
 
-    .authors-list {
-      list-style: Balma Ayala  Caroline Herrera  Fabián Valenzuela  Vicente Tapia;
+    .authors-list {Balma Ayala  Caroline Herrera  Fabián Valenzuela  Vicente Tapia
+      list-style: none;
       display: flex;
       flex-wrap: wrap;
       gap: 0.4rem 1.8rem;
